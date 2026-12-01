@@ -189,13 +189,17 @@ def build_feed(
 
     haftarot: dict[str, dict] = catalog.get("haftarot", {})
 
-    # Collect Shabbatot for the rolling window (e.g., previous week + upcoming week)
-    # Walk backwards from ref_date by 7-day steps; if a holiday Shabbat has no regular
-    # Perasha, look one week further back so the feed still has active episodes.
+    # Collect Shabbatot for the rolling window (e.g., previous week + upcoming week).
+    # On Saturday (weekday == 5), advance by 1 day so Hebcal resolves NEXT Shabbat's
+    # Perasha (while keeping today's Shabbat as the prior week in the 2-week window).
+    effective_date = ref_date + timedelta(days=1) if ref_date.weekday() == 5 else ref_date
+
+    # Walk backwards from effective_date by 7-day steps; if a holiday Shabbat has no
+    # regular Perasha, look one week further back so the feed still has active episodes.
     shabbat_entries: list[tuple[date, list[PerashaInfo]]] = []
     seen_shabbat: set[date] = set()
     for offset_weeks in range(weeks + 2):
-        probe = ref_date - timedelta(days=7 * offset_weeks)
+        probe = effective_date - timedelta(days=7 * offset_weeks)
         shabbat_dt, perashiyot = fetch_hebcal_shabbat(probe, israel=israel)
         if shabbat_dt and perashiyot and shabbat_dt not in seen_shabbat:
             seen_shabbat.add(shabbat_dt)
@@ -209,10 +213,18 @@ def build_feed(
     # Build episode records
     episodes: list[dict] = []
     for shabbat_dt, perashiyot in shabbat_entries:
-        # Publish timestamp: Sunday 07:00 UTC starting this Perasha's week (Shabbat - 6 days)
-        week_sunday = shabbat_dt - timedelta(days=6)
+        # Publish timestamp: Saturday 22:00 UTC one week prior (Shabbat - 7 days),
+        # so when the Saturday 23:00 UTC Action runs, all staggered timestamps
+        # (22:01..22:08 UTC) are already in the past and sort cleanly Oldest -> Newest.
+        release_saturday = shabbat_dt - timedelta(days=7)
         base_dt = datetime(
-            week_sunday.year, week_sunday.month, week_sunday.day, 7, 0, 0, tzinfo=timezone.utc
+            release_saturday.year,
+            release_saturday.month,
+            release_saturday.day,
+            22,
+            0,
+            0,
+            tzinfo=timezone.utc,
         )
 
         minute_offset = 1
@@ -288,7 +300,7 @@ def build_feed(
     ET.SubElement(channel, "link").text = "https://www.pizmonim.org/hazzan.php?hazzan=AZami"
     ET.SubElement(channel, "description").text = (
         "Weekly Diaspora Perasha audio (7 Aliyot by Hazzan Abe Zami + Haftara by "
-        "Hazzan Meyer Mickey Kairey) from Pizmonim.org. Automatically updated every Sunday "
+        "Hazzan Meyer Mickey Kairey) from Pizmonim.org. Automatically updated every Saturday "
         "with a rolling 2-week window."
     )
     ET.SubElement(channel, "language").text = "he"

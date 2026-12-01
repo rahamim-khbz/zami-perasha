@@ -3,7 +3,7 @@
 Automated Diaspora weekly Perasha RSS feed with:
 - **7 Aliyot** (`1. Rishon` – `7. Shebii`) by **Hazzan Abe Zami** (from [Pizmonim.org](https://www.pizmonim.org/hazzan.php?hazzan=AZami))
 - **8. Haftara** by **Hazzan Meyer Mickey Kairey** (and Hazzan Isaac Cabasso for *VeZot HaBerakha*) from [Pizmonim.org](https://www.pizmonim.org/section.php?maqam=Haftarot)
-- **Rolling 2-week window** (automatically updated every Sunday at 07:00 UTC via GitHub Actions)
+- **Rolling 2-week window** (automatically updated every Saturday at 23:00 UTC via GitHub Actions)
 
 ## RSS Feed URL
 ```

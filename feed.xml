@@ -3,7 +3,7 @@
   <channel>
     <title>Abe Zami — Weekly Perasha</title>
     <link>https://www.pizmonim.org/hazzan.php?hazzan=AZami</link>
-    <description>Weekly Diaspora Perasha audio (7 Aliyot by Hazzan Abe Zami + Haftara by Hazzan Meyer Mickey Kairey) from Pizmonim.org. Automatically updated every Sunday with a rolling 2-week window.</description>
+    <description>Weekly Diaspora Perasha audio (7 Aliyot by Hazzan Abe Zami + Haftara by Hazzan Meyer Mickey Kairey) from Pizmonim.org. Automatically updated every Saturday with a rolling 2-week window.</description>
     <language>he</language>
     <atom:link href="https://rahamim-khbz.github.io/zami-perasha/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Hazzan Abe Zami</itunes:author>
@@ -18,13 +18,13 @@
       <title>Abe Zami — Weekly Perasha</title>
       <link>https://www.pizmonim.org/hazzan.php?hazzan=AZami</link>
     </image>
-    <lastBuildDate>Sun, 29 Nov 2026 07:08:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:08:00 +0000</lastBuildDate>
     <item>
       <title>Vayesheb — 8. Haftara (M. Kairey)</title>
       <description>Haftarat Perashat Vayesheb (וישב). Shabbat 2026-12-05. Recited by Hazzan Meyer Mickey Kairey via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3359</link>
       <guid isPermaLink="false">zami-perasha-2026-12-05-09-8-haftara</guid>
-      <pubDate>Sun, 29 Nov 2026 07:08:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 22:08:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Haftarat%20Vayesheb.mp3" length="12657543" type="audio/mpeg" />
       <itunes:author>Hazzan Meyer Mickey Kairey</itunes:author>
       <itunes:season>9</itunes:season>
@@ -38,7 +38,7 @@
       <description>Perashat Vayesheb (וישב) — Aliyah 7 (Shebii). Shabbat 2026-12-05. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3149</link>
       <guid isPermaLink="false">zami-perasha-2026-12-05-09-7</guid>
-      <pubDate>Sun, 29 Nov 2026 07:07:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 22:07:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayesheb%20Shebii.mp3" length="14919962" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>9</itunes:season>
@@ -52,7 +52,7 @@
       <description>Perashat Vayesheb (וישב) — Aliyah 6 (Shishi). Shabbat 2026-12-05. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3148</link>
       <guid isPermaLink="false">zami-perasha-2026-12-05-09-6</guid>
-      <pubDate>Sun, 29 Nov 2026 07:06:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 22:06:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayesheb%20Shishi.mp3" length="11468498" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>9</itunes:season>
@@ -66,7 +66,7 @@
       <description>Perashat Vayesheb (וישב) — Aliyah 5 (Hamishi). Shabbat 2026-12-05. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3147</link>
       <guid isPermaLink="false">zami-perasha-2026-12-05-09-5</guid>
-      <pubDate>Sun, 29 Nov 2026 07:05:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 22:05:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayesheb%20Hamishi.mp3" length="4710687" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>9</itunes:season>
@@ -80,7 +80,7 @@
       <description>Perashat Vayesheb (וישב) — Aliyah 4 (Rebii). Shabbat 2026-12-05. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3146</link>
       <guid isPermaLink="false">zami-perasha-2026-12-05-09-4</guid>
-      <pubDate>Sun, 29 Nov 2026 07:04:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 22:04:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayesheb%20Rebii.mp3" length="17533093" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>9</itunes:season>
@@ -94,7 +94,7 @@
       <description>Perashat Vayesheb (וישב) — Aliyah 3 (Shelishi). Shabbat 2026-12-05. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3145</link>
       <guid isPermaLink="false">zami-perasha-2026-12-05-09-3</guid>
-      <pubDate>Sun, 29 Nov 2026 07:03:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 22:03:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayesheb%20Shelishi.mp3" length="8721736" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>9</itunes:season>
@@ -108,7 +108,7 @@
       <description>Perashat Vayesheb (וישב) — Aliyah 2 (Sheni). Shabbat 2026-12-05. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3144</link>
       <guid isPermaLink="false">zami-perasha-2026-12-05-09-2</guid>
-      <pubDate>Sun, 29 Nov 2026 07:02:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 22:02:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayesheb%20Sheni.mp3" length="6664009" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>9</itunes:season>
@@ -122,7 +122,7 @@
       <description>Perashat Vayesheb (וישב) — Aliyah 1 (Rishon). Shabbat 2026-12-05. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3143</link>
       <guid isPermaLink="false">zami-perasha-2026-12-05-09-1</guid>
-      <pubDate>Sun, 29 Nov 2026 07:01:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 22:01:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayesheb%20Rishon.mp3" length="7366622" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>9</itunes:season>
@@ -136,7 +136,7 @@
       <description>Haftarat Perashat Vayishlah (וישלח). Shabbat 2026-11-28. Recited by Hazzan Meyer Mickey Kairey via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3358</link>
       <guid isPermaLink="false">zami-perasha-2026-11-28-08-8-haftara</guid>
-      <pubDate>Sun, 22 Nov 2026 07:08:00 +0000</pubDate>
+      <pubDate>Sat, 21 Nov 2026 22:08:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Haftarat%20Vayishlah.mp3" length="5453240" type="audio/mpeg" />
       <itunes:author>Hazzan Meyer Mickey Kairey</itunes:author>
       <itunes:season>8</itunes:season>
@@ -150,7 +150,7 @@
       <description>Perashat Vayishlah (וישלח) — Aliyah 7 (Shebii). Shabbat 2026-11-28. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3138</link>
       <guid isPermaLink="false">zami-perasha-2026-11-28-08-7</guid>
-      <pubDate>Sun, 22 Nov 2026 07:07:00 +0000</pubDate>
+      <pubDate>Sat, 21 Nov 2026 22:07:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayishlah%20Shebii.mp3" length="9566331" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>8</itunes:season>
@@ -164,7 +164,7 @@
       <description>Perashat Vayishlah (וישלח) — Aliyah 6 (Shishi). Shabbat 2026-11-28. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3137</link>
       <guid isPermaLink="false">zami-perasha-2026-11-28-08-6</guid>
-      <pubDate>Sun, 22 Nov 2026 07:06:00 +0000</pubDate>
+      <pubDate>Sat, 21 Nov 2026 22:06:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayishlah%20Shishi.mp3" length="19537575" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>8</itunes:season>
@@ -178,7 +178,7 @@
       <description>Perashat Vayishlah (וישלח) — Aliyah 5 (Hamishi). Shabbat 2026-11-28. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3136</link>
       <guid isPermaLink="false">zami-perasha-2026-11-28-08-5</guid>
-      <pubDate>Sun, 22 Nov 2026 07:05:00 +0000</pubDate>
+      <pubDate>Sat, 21 Nov 2026 22:05:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayishlah%20Hamishi.mp3" length="25072864" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>8</itunes:season>
@@ -192,7 +192,7 @@
       <description>Perashat Vayishlah (וישלח) — Aliyah 4 (Rebii). Shabbat 2026-11-28. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3135</link>
       <guid isPermaLink="false">zami-perasha-2026-11-28-08-4</guid>
-      <pubDate>Sun, 22 Nov 2026 07:04:00 +0000</pubDate>
+      <pubDate>Sat, 21 Nov 2026 22:04:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayishlah%20Rebii.mp3" length="8687282" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>8</itunes:season>
@@ -206,7 +206,7 @@
       <description>Perashat Vayishlah (וישלח) — Aliyah 3 (Shelishi). Shabbat 2026-11-28. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3134</link>
       <guid isPermaLink="false">zami-perasha-2026-11-28-08-3</guid>
-      <pubDate>Sun, 22 Nov 2026 07:03:00 +0000</pubDate>
+      <pubDate>Sat, 21 Nov 2026 22:03:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayishlah%20Shelishi.mp3" length="5329781" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>8</itunes:season>
@@ -220,7 +220,7 @@
       <description>Perashat Vayishlah (וישלח) — Aliyah 2 (Sheni). Shabbat 2026-11-28. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3133</link>
       <guid isPermaLink="false">zami-perasha-2026-11-28-08-2</guid>
-      <pubDate>Sun, 22 Nov 2026 07:02:00 +0000</pubDate>
+      <pubDate>Sat, 21 Nov 2026 22:02:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayishlah%20Sheni.mp3" length="10045526" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>8</itunes:season>
@@ -234,7 +234,7 @@
       <description>Perashat Vayishlah (וישלח) — Aliyah 1 (Rishon). Shabbat 2026-11-28. Torah reading by Hazzan Abe Zami via Pizmonim.org.</description>
       <link>https://www.pizmonim.org/book.php?recording=3132</link>
       <guid isPermaLink="false">zami-perasha-2026-11-28-08-1</guid>
-      <pubDate>Sun, 22 Nov 2026 07:01:00 +0000</pubDate>
+      <pubDate>Sat, 21 Nov 2026 22:01:00 +0000</pubDate>
       <enclosure url="https://www.pizmonim.org/MP3/Vayishlah%20Rishon.mp3" length="6541863" type="audio/mpeg" />
       <itunes:author>Hazzan Abe Zami</itunes:author>
       <itunes:season>8</itunes:season>
