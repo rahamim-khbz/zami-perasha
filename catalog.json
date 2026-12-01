@@ -1,0 +1,3790 @@
+{
+  "source": "https://www.pizmonim.org/hazzan.php?hazzan=AZami",
+  "haftarot_source": "https://www.pizmonim.org/section.php?maqam=Haftarot",
+  "count": 378,
+  "haftarot_count": 54,
+  "tracks": [
+    {
+      "parasha_number": 1,
+      "parasha_name": "Bereshit",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3055",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3055",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bereshit%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 1,
+      "parasha_name": "Bereshit",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3056",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3056",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bereshit%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 1,
+      "parasha_name": "Bereshit",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3057",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3057",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bereshit%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 1,
+      "parasha_name": "Bereshit",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3058",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3058",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bereshit%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 1,
+      "parasha_name": "Bereshit",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3059",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3059",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bereshit%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 1,
+      "parasha_name": "Bereshit",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3060",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3060",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bereshit%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 1,
+      "parasha_name": "Bereshit",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3061",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3061",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bereshit%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 2,
+      "parasha_name": "Noah",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3066",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3066",
+      "mp3_url": "https://www.pizmonim.org/MP3/Noah%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 2,
+      "parasha_name": "Noah",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3067",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3067",
+      "mp3_url": "https://www.pizmonim.org/MP3/Noah%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 2,
+      "parasha_name": "Noah",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3068",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3068",
+      "mp3_url": "https://www.pizmonim.org/MP3/Noah%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 2,
+      "parasha_name": "Noah",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3069",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3069",
+      "mp3_url": "https://www.pizmonim.org/MP3/Noah%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 2,
+      "parasha_name": "Noah",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3070",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3070",
+      "mp3_url": "https://www.pizmonim.org/MP3/Noah%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 2,
+      "parasha_name": "Noah",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3071",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3071",
+      "mp3_url": "https://www.pizmonim.org/MP3/Noah%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 2,
+      "parasha_name": "Noah",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3072",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3072",
+      "mp3_url": "https://www.pizmonim.org/MP3/Noah%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 3,
+      "parasha_name": "Lekh Lekha",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3077",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3077",
+      "mp3_url": "https://www.pizmonim.org/MP3/Lekh%20Lekha%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 3,
+      "parasha_name": "Lekh Lekha",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3078",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3078",
+      "mp3_url": "https://www.pizmonim.org/MP3/Lekh%20Lekha%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 3,
+      "parasha_name": "Lekh Lekha",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3079",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3079",
+      "mp3_url": "https://www.pizmonim.org/MP3/Lekh%20Lekha%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 3,
+      "parasha_name": "Lekh Lekha",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3080",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3080",
+      "mp3_url": "https://www.pizmonim.org/MP3/Lekh%20Lekha%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 3,
+      "parasha_name": "Lekh Lekha",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3081",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3081",
+      "mp3_url": "https://www.pizmonim.org/MP3/Lekh%20Lekha%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 3,
+      "parasha_name": "Lekh Lekha",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3082",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3082",
+      "mp3_url": "https://www.pizmonim.org/MP3/Lekh%20Lekha%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 3,
+      "parasha_name": "Lekh Lekha",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3083",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3083",
+      "mp3_url": "https://www.pizmonim.org/MP3/Lekh%20Lekha%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 4,
+      "parasha_name": "Vayera",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3088",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3088",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayera%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 4,
+      "parasha_name": "Vayera",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3089",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3089",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayera%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 4,
+      "parasha_name": "Vayera",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3090",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3090",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayera%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 4,
+      "parasha_name": "Vayera",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3091",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3091",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayera%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 4,
+      "parasha_name": "Vayera",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3092",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3092",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayera%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 4,
+      "parasha_name": "Vayera",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3093",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3093",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayera%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 4,
+      "parasha_name": "Vayera",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3094",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3094",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayera%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 5,
+      "parasha_name": "Haye Sarah",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3099",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3099",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haye%20Sarah%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 5,
+      "parasha_name": "Haye Sarah",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3100",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3100",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haye%20Sarah%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 5,
+      "parasha_name": "Haye Sarah",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3101",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3101",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haye%20Sarah%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 5,
+      "parasha_name": "Haye Sarah",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3102",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3102",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haye%20Sarah%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 5,
+      "parasha_name": "Haye Sarah",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3103",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3103",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haye%20Sarah%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 5,
+      "parasha_name": "Haye Sarah",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3104",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3104",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haye%20Sarah%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 5,
+      "parasha_name": "Haye Sarah",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3105",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3105",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haye%20Sarah%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 6,
+      "parasha_name": "Toledot",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3110",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3110",
+      "mp3_url": "https://www.pizmonim.org/MP3/Toledot%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 6,
+      "parasha_name": "Toledot",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3111",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3111",
+      "mp3_url": "https://www.pizmonim.org/MP3/Toledot%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 6,
+      "parasha_name": "Toledot",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3112",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3112",
+      "mp3_url": "https://www.pizmonim.org/MP3/Toledot%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 6,
+      "parasha_name": "Toledot",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3113",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3113",
+      "mp3_url": "https://www.pizmonim.org/MP3/Toledot%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 6,
+      "parasha_name": "Toledot",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3114",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3114",
+      "mp3_url": "https://www.pizmonim.org/MP3/Toledot%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 6,
+      "parasha_name": "Toledot",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3115",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3115",
+      "mp3_url": "https://www.pizmonim.org/MP3/Toledot%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 6,
+      "parasha_name": "Toledot",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3116",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3116",
+      "mp3_url": "https://www.pizmonim.org/MP3/Toledot%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 7,
+      "parasha_name": "Vayesse",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3121",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3121",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesse%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 7,
+      "parasha_name": "Vayesse",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3122",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3122",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesse%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 7,
+      "parasha_name": "Vayesse",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3123",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3123",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesse%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 7,
+      "parasha_name": "Vayesse",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3124",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3124",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesse%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 7,
+      "parasha_name": "Vayesse",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3125",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3125",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesse%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 7,
+      "parasha_name": "Vayesse",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3126",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3126",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesse%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 7,
+      "parasha_name": "Vayesse",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3127",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3127",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesse%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 8,
+      "parasha_name": "Vayishlah",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3132",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3132",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayishlah%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 8,
+      "parasha_name": "Vayishlah",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3133",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3133",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayishlah%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 8,
+      "parasha_name": "Vayishlah",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3134",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3134",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayishlah%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 8,
+      "parasha_name": "Vayishlah",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3135",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3135",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayishlah%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 8,
+      "parasha_name": "Vayishlah",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3136",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3136",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayishlah%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 8,
+      "parasha_name": "Vayishlah",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3137",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3137",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayishlah%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 8,
+      "parasha_name": "Vayishlah",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3138",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3138",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayishlah%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 9,
+      "parasha_name": "Vayesheb",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3143",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3143",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesheb%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 9,
+      "parasha_name": "Vayesheb",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3144",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3144",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesheb%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 9,
+      "parasha_name": "Vayesheb",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3145",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3145",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesheb%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 9,
+      "parasha_name": "Vayesheb",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3146",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3146",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesheb%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 9,
+      "parasha_name": "Vayesheb",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3147",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3147",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesheb%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 9,
+      "parasha_name": "Vayesheb",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3148",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3148",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesheb%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 9,
+      "parasha_name": "Vayesheb",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3149",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3149",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayesheb%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 10,
+      "parasha_name": "Miqes",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3154",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3154",
+      "mp3_url": "https://www.pizmonim.org/MP3/Miqes%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 10,
+      "parasha_name": "Miqes",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3155",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3155",
+      "mp3_url": "https://www.pizmonim.org/MP3/Miqes%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 10,
+      "parasha_name": "Miqes",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3156",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3156",
+      "mp3_url": "https://www.pizmonim.org/MP3/Miqes%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 10,
+      "parasha_name": "Miqes",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3157",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3157",
+      "mp3_url": "https://www.pizmonim.org/MP3/Miqes%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 10,
+      "parasha_name": "Miqes",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3158",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3158",
+      "mp3_url": "https://www.pizmonim.org/MP3/Miqes%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 10,
+      "parasha_name": "Miqes",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3159",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3159",
+      "mp3_url": "https://www.pizmonim.org/MP3/Miqes%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 10,
+      "parasha_name": "Miqes",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3160",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3160",
+      "mp3_url": "https://www.pizmonim.org/MP3/Miqes%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 11,
+      "parasha_name": "Vayigash",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3165",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3165",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayigash%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 11,
+      "parasha_name": "Vayigash",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3166",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3166",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayigash%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 11,
+      "parasha_name": "Vayigash",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3167",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3167",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayigash%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 11,
+      "parasha_name": "Vayigash",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3168",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3168",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayigash%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 11,
+      "parasha_name": "Vayigash",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3169",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3169",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayigash%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 11,
+      "parasha_name": "Vayigash",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3170",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3170",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayigash%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 11,
+      "parasha_name": "Vayigash",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3172",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3172",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayigash%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 12,
+      "parasha_name": "Vayehi",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3177",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3177",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayehi%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 12,
+      "parasha_name": "Vayehi",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3178",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3178",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayehi%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 12,
+      "parasha_name": "Vayehi",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3179",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3179",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayehi%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 12,
+      "parasha_name": "Vayehi",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3180",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3180",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayehi%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 12,
+      "parasha_name": "Vayehi",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3181",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3181",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayehi%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 12,
+      "parasha_name": "Vayehi",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3182",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3182",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayehi%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 12,
+      "parasha_name": "Vayehi",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3183",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3183",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayehi%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 13,
+      "parasha_name": "Shemot",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3188",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3188",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemot%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 13,
+      "parasha_name": "Shemot",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3189",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3189",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemot%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 13,
+      "parasha_name": "Shemot",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3190",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3190",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemot%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 13,
+      "parasha_name": "Shemot",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3191",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3191",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemot%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 13,
+      "parasha_name": "Shemot",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3192",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3192",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemot%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 13,
+      "parasha_name": "Shemot",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3193",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3193",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemot%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 13,
+      "parasha_name": "Shemot",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3194",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3194",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemot%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 14,
+      "parasha_name": "Vaera",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3199",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3199",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaera%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 14,
+      "parasha_name": "Vaera",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3200",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3200",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaera%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 14,
+      "parasha_name": "Vaera",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3201",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3201",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaera%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 14,
+      "parasha_name": "Vaera",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3202",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3202",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaera%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 14,
+      "parasha_name": "Vaera",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3203",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3203",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaera%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 14,
+      "parasha_name": "Vaera",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3204",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3204",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaera%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 14,
+      "parasha_name": "Vaera",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3205",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3205",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaera%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 15,
+      "parasha_name": "Bo",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3210",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3210",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bo%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 15,
+      "parasha_name": "Bo",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3211",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3211",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bo%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 15,
+      "parasha_name": "Bo",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3212",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3212",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bo%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 15,
+      "parasha_name": "Bo",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3213",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3213",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bo%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 15,
+      "parasha_name": "Bo",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3214",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3214",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bo%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 15,
+      "parasha_name": "Bo",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3215",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3215",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bo%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 15,
+      "parasha_name": "Bo",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3216",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3216",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bo%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 16,
+      "parasha_name": "Beshalah",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3221",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3221",
+      "mp3_url": "https://www.pizmonim.org/MP3/Beshalah%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 16,
+      "parasha_name": "Beshalah",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3222",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3222",
+      "mp3_url": "https://www.pizmonim.org/MP3/Beshalah%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 16,
+      "parasha_name": "Beshalah",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3223",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3223",
+      "mp3_url": "https://www.pizmonim.org/MP3/Beshalah%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 16,
+      "parasha_name": "Beshalah",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3224",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3224",
+      "mp3_url": "https://www.pizmonim.org/MP3/Beshalah%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 16,
+      "parasha_name": "Beshalah",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3225",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3225",
+      "mp3_url": "https://www.pizmonim.org/MP3/Beshalah%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 16,
+      "parasha_name": "Beshalah",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3226",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3226",
+      "mp3_url": "https://www.pizmonim.org/MP3/Beshalah%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 16,
+      "parasha_name": "Beshalah",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3227",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3227",
+      "mp3_url": "https://www.pizmonim.org/MP3/Beshalah%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 17,
+      "parasha_name": "Yitro",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3232",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3232",
+      "mp3_url": "https://www.pizmonim.org/MP3/Yitro%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 17,
+      "parasha_name": "Yitro",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3233",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3233",
+      "mp3_url": "https://www.pizmonim.org/MP3/Yitro%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 17,
+      "parasha_name": "Yitro",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3234",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3234",
+      "mp3_url": "https://www.pizmonim.org/MP3/Yitro%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 17,
+      "parasha_name": "Yitro",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3235",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3235",
+      "mp3_url": "https://www.pizmonim.org/MP3/Yitro%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 17,
+      "parasha_name": "Yitro",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3236",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3236",
+      "mp3_url": "https://www.pizmonim.org/MP3/Yitro%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 17,
+      "parasha_name": "Yitro",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3237",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3237",
+      "mp3_url": "https://www.pizmonim.org/MP3/Yitro%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 17,
+      "parasha_name": "Yitro",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3238",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3238",
+      "mp3_url": "https://www.pizmonim.org/MP3/Yitro%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 18,
+      "parasha_name": "Mishpatim",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3243",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3243",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mishpatim%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 18,
+      "parasha_name": "Mishpatim",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3244",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3244",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mishpatim%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 18,
+      "parasha_name": "Mishpatim",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3245",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3245",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mishpatim%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 18,
+      "parasha_name": "Mishpatim",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3246",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3246",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mishpatim%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 18,
+      "parasha_name": "Mishpatim",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3247",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3247",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mishpatim%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 18,
+      "parasha_name": "Mishpatim",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3248",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3248",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mishpatim%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 18,
+      "parasha_name": "Mishpatim",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3249",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3249",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mishpatim%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 19,
+      "parasha_name": "Terumah",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3254",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3254",
+      "mp3_url": "https://www.pizmonim.org/MP3/Terumah%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 19,
+      "parasha_name": "Terumah",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3255",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3255",
+      "mp3_url": "https://www.pizmonim.org/MP3/Terumah%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 19,
+      "parasha_name": "Terumah",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3256",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3256",
+      "mp3_url": "https://www.pizmonim.org/MP3/Terumah%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 19,
+      "parasha_name": "Terumah",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3257",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3257",
+      "mp3_url": "https://www.pizmonim.org/MP3/Terumah%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 19,
+      "parasha_name": "Terumah",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3258",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3258",
+      "mp3_url": "https://www.pizmonim.org/MP3/Terumah%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 19,
+      "parasha_name": "Terumah",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3259",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3259",
+      "mp3_url": "https://www.pizmonim.org/MP3/Terumah%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 19,
+      "parasha_name": "Terumah",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3260",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3260",
+      "mp3_url": "https://www.pizmonim.org/MP3/Terumah%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 20,
+      "parasha_name": "Tessave",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3265",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3265",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tessave%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 20,
+      "parasha_name": "Tessave",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3266",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3266",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tessave%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 20,
+      "parasha_name": "Tessave",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3267",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3267",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tessave%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 20,
+      "parasha_name": "Tessave",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3268",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3268",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tessave%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 20,
+      "parasha_name": "Tessave",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3269",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3269",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tessave%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 20,
+      "parasha_name": "Tessave",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3270",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3270",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tessave%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 20,
+      "parasha_name": "Tessave",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3271",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3271",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tessave%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 21,
+      "parasha_name": "Ki Tisa",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3276",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3276",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tisa%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 21,
+      "parasha_name": "Ki Tisa",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3277",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3277",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tisa%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 21,
+      "parasha_name": "Ki Tisa",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3278",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3278",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tisa%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 21,
+      "parasha_name": "Ki Tisa",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3279",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3279",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tisa%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 21,
+      "parasha_name": "Ki Tisa",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3280",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3280",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tisa%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 21,
+      "parasha_name": "Ki Tisa",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3281",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3281",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tisa%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 21,
+      "parasha_name": "Ki Tisa",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3282",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3282",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tisa%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 22,
+      "parasha_name": "Vayaqhel",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3287",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3287",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayaqhel%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 22,
+      "parasha_name": "Vayaqhel",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3288",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3288",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayaqhel%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 22,
+      "parasha_name": "Vayaqhel",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3289",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3289",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayaqhel%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 22,
+      "parasha_name": "Vayaqhel",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3290",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3290",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayaqhel%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 22,
+      "parasha_name": "Vayaqhel",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3291",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3291",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayaqhel%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 22,
+      "parasha_name": "Vayaqhel",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3292",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3292",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayaqhel%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 22,
+      "parasha_name": "Vayaqhel",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3293",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3293",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayaqhel%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 23,
+      "parasha_name": "Pequdei",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3298",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3298",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pequdei%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 23,
+      "parasha_name": "Pequdei",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3299",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3299",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pequdei%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 23,
+      "parasha_name": "Pequdei",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3300",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3300",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pequdei%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 23,
+      "parasha_name": "Pequdei",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3301",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3301",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pequdei%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 23,
+      "parasha_name": "Pequdei",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3302",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3302",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pequdei%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 23,
+      "parasha_name": "Pequdei",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3303",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3303",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pequdei%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 23,
+      "parasha_name": "Pequdei",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3304",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3304",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pequdei%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 24,
+      "parasha_name": "Vayiqra",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2724",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2724",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayiqra%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 24,
+      "parasha_name": "Vayiqra",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2725",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2725",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayiqra%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 24,
+      "parasha_name": "Vayiqra",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2726",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2726",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayiqra%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 24,
+      "parasha_name": "Vayiqra",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2727",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2727",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayiqra%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 24,
+      "parasha_name": "Vayiqra",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2728",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2728",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayiqra%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 24,
+      "parasha_name": "Vayiqra",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2729",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2729",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayiqra%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 24,
+      "parasha_name": "Vayiqra",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2730",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2730",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayiqra%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 25,
+      "parasha_name": "Sav",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2736",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2736",
+      "mp3_url": "https://www.pizmonim.org/MP3/Sav%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 25,
+      "parasha_name": "Sav",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2737",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2737",
+      "mp3_url": "https://www.pizmonim.org/MP3/Sav%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 25,
+      "parasha_name": "Sav",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2738",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2738",
+      "mp3_url": "https://www.pizmonim.org/MP3/Sav%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 25,
+      "parasha_name": "Sav",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2739",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2739",
+      "mp3_url": "https://www.pizmonim.org/MP3/Sav%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 25,
+      "parasha_name": "Sav",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2740",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2740",
+      "mp3_url": "https://www.pizmonim.org/MP3/Sav%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 25,
+      "parasha_name": "Sav",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2741",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2741",
+      "mp3_url": "https://www.pizmonim.org/MP3/Sav%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 25,
+      "parasha_name": "Sav",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2742",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2742",
+      "mp3_url": "https://www.pizmonim.org/MP3/Sav%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 26,
+      "parasha_name": "Shemini",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2713",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2713",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemini%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 26,
+      "parasha_name": "Shemini",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2714",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2714",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemini%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 26,
+      "parasha_name": "Shemini",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2715",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2715",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemini%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 26,
+      "parasha_name": "Shemini",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2716",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2716",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemini%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 26,
+      "parasha_name": "Shemini",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2717",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2717",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemini%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 26,
+      "parasha_name": "Shemini",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2718",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2718",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemini%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 26,
+      "parasha_name": "Shemini",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2719",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2719",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shemini%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 27,
+      "parasha_name": "Tazria",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2747",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2747",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tazria%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 27,
+      "parasha_name": "Tazria",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2748",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2748",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tazria%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 27,
+      "parasha_name": "Tazria",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2749",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2749",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tazria%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 27,
+      "parasha_name": "Tazria",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2750",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2750",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tazria%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 27,
+      "parasha_name": "Tazria",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2751",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2751",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tazria%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 27,
+      "parasha_name": "Tazria",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2752",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2752",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tazria%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 27,
+      "parasha_name": "Tazria",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2753",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2753",
+      "mp3_url": "https://www.pizmonim.org/MP3/Tazria%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 28,
+      "parasha_name": "Mesora",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2758",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2758",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mesora%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 28,
+      "parasha_name": "Mesora",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2759",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2759",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mesora%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 28,
+      "parasha_name": "Mesora",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2760",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2760",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mesora%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 28,
+      "parasha_name": "Mesora",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2761",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2761",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mesora%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 28,
+      "parasha_name": "Mesora",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2762",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2762",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mesora%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 28,
+      "parasha_name": "Mesora",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2763",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2763",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mesora%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 28,
+      "parasha_name": "Mesora",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2764",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2764",
+      "mp3_url": "https://www.pizmonim.org/MP3/Mesora%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 29,
+      "parasha_name": "Ahare",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2769",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2769",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ahare%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 29,
+      "parasha_name": "Ahare",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2770",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2770",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ahare%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 29,
+      "parasha_name": "Ahare",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2771",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2771",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ahare%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 29,
+      "parasha_name": "Ahare",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2772",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2772",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ahare%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 29,
+      "parasha_name": "Ahare",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2773",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2773",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ahare%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 29,
+      "parasha_name": "Ahare",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2774",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2774",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ahare%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 29,
+      "parasha_name": "Ahare",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2775",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2775",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ahare%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 30,
+      "parasha_name": "Qedoshim",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2780",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2780",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qedoshim%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 30,
+      "parasha_name": "Qedoshim",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2781",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2781",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qedoshim%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 30,
+      "parasha_name": "Qedoshim",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2782",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2782",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qedoshim%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 30,
+      "parasha_name": "Qedoshim",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2783",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2783",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qedoshim%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 30,
+      "parasha_name": "Qedoshim",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2784",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2784",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qedoshim%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 30,
+      "parasha_name": "Qedoshim",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2785",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2785",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qedoshim%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 30,
+      "parasha_name": "Qedoshim",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2786",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2786",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qedoshim%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 31,
+      "parasha_name": "Emor",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2791",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2791",
+      "mp3_url": "https://www.pizmonim.org/MP3/Emor%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 31,
+      "parasha_name": "Emor",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2792",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2792",
+      "mp3_url": "https://www.pizmonim.org/MP3/Emor%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 31,
+      "parasha_name": "Emor",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2793",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2793",
+      "mp3_url": "https://www.pizmonim.org/MP3/Emor%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 31,
+      "parasha_name": "Emor",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2794",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2794",
+      "mp3_url": "https://www.pizmonim.org/MP3/Emor%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 31,
+      "parasha_name": "Emor",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2795",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2795",
+      "mp3_url": "https://www.pizmonim.org/MP3/Emor%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 31,
+      "parasha_name": "Emor",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2796",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2796",
+      "mp3_url": "https://www.pizmonim.org/MP3/Emor%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 31,
+      "parasha_name": "Emor",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2797",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2797",
+      "mp3_url": "https://www.pizmonim.org/MP3/Emor%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 32,
+      "parasha_name": "Behar",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2802",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2802",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behar%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 32,
+      "parasha_name": "Behar",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2803",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2803",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behar%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 32,
+      "parasha_name": "Behar",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2804",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2804",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behar%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 32,
+      "parasha_name": "Behar",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2805",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2805",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behar%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 32,
+      "parasha_name": "Behar",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2806",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2806",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behar%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 32,
+      "parasha_name": "Behar",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2807",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2807",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behar%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 32,
+      "parasha_name": "Behar",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2808",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2808",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behar%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 33,
+      "parasha_name": "Behuqotai",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2813",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2813",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behuqotai%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 33,
+      "parasha_name": "Behuqotai",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2814",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2814",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behuqotai%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 33,
+      "parasha_name": "Behuqotai",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2815",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2815",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behuqotai%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 33,
+      "parasha_name": "Behuqotai",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2816",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2816",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behuqotai%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 33,
+      "parasha_name": "Behuqotai",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2817",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2817",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behuqotai%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 33,
+      "parasha_name": "Behuqotai",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2818",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2818",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behuqotai%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 33,
+      "parasha_name": "Behuqotai",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2819",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2819",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behuqotai%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 34,
+      "parasha_name": "Bemidbar",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2824",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2824",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bemidbar%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 34,
+      "parasha_name": "Bemidbar",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2825",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2825",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bemidbar%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 34,
+      "parasha_name": "Bemidbar",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2826",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2826",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bemidbar%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 34,
+      "parasha_name": "Bemidbar",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2827",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2827",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bemidbar%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 34,
+      "parasha_name": "Bemidbar",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2828",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2828",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bemidbar%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 34,
+      "parasha_name": "Bemidbar",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2829",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2829",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bemidbar%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 34,
+      "parasha_name": "Bemidbar",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2830",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2830",
+      "mp3_url": "https://www.pizmonim.org/MP3/Bemidbar%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 35,
+      "parasha_name": "Naso",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2835",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2835",
+      "mp3_url": "https://www.pizmonim.org/MP3/Naso%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 35,
+      "parasha_name": "Naso",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2836",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2836",
+      "mp3_url": "https://www.pizmonim.org/MP3/Naso%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 35,
+      "parasha_name": "Naso",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2837",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2837",
+      "mp3_url": "https://www.pizmonim.org/MP3/Naso%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 35,
+      "parasha_name": "Naso",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2838",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2838",
+      "mp3_url": "https://www.pizmonim.org/MP3/Naso%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 35,
+      "parasha_name": "Naso",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2839",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2839",
+      "mp3_url": "https://www.pizmonim.org/MP3/Naso%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 35,
+      "parasha_name": "Naso",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2840",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2840",
+      "mp3_url": "https://www.pizmonim.org/MP3/Naso%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 35,
+      "parasha_name": "Naso",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2841",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2841",
+      "mp3_url": "https://www.pizmonim.org/MP3/Naso%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 36,
+      "parasha_name": "Behaalotekha",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2846",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2846",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behaalotekha%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 36,
+      "parasha_name": "Behaalotekha",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2847",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2847",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behaalotekha%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 36,
+      "parasha_name": "Behaalotekha",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2848",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2848",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behaalotekha%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 36,
+      "parasha_name": "Behaalotekha",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2849",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2849",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behaalotekha%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 36,
+      "parasha_name": "Behaalotekha",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2850",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2850",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behaalotekha%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 36,
+      "parasha_name": "Behaalotekha",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2851",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2851",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behaalotekha%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 36,
+      "parasha_name": "Behaalotekha",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2852",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2852",
+      "mp3_url": "https://www.pizmonim.org/MP3/Behaalotekha%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 37,
+      "parasha_name": "Shelah",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2857",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2857",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shelah%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 37,
+      "parasha_name": "Shelah",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2858",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2858",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shelah%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 37,
+      "parasha_name": "Shelah",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2859",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2859",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shelah%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 37,
+      "parasha_name": "Shelah",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2860",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2860",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shelah%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 37,
+      "parasha_name": "Shelah",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2861",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2861",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shelah%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 37,
+      "parasha_name": "Shelah",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2862",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2862",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shelah%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 37,
+      "parasha_name": "Shelah",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2863",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2863",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shelah%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 38,
+      "parasha_name": "Qorah",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2868",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2868",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qorah%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 38,
+      "parasha_name": "Qorah",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2869",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2869",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qorah%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 38,
+      "parasha_name": "Qorah",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2870",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2870",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qorah%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 38,
+      "parasha_name": "Qorah",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2871",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2871",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qorah%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 38,
+      "parasha_name": "Qorah",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2872",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2872",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qorah%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 38,
+      "parasha_name": "Qorah",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2873",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2873",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qorah%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 38,
+      "parasha_name": "Qorah",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2874",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2874",
+      "mp3_url": "https://www.pizmonim.org/MP3/Qorah%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 39,
+      "parasha_name": "Huqat",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2879",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2879",
+      "mp3_url": "https://www.pizmonim.org/MP3/Huqat%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 39,
+      "parasha_name": "Huqat",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2880",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2880",
+      "mp3_url": "https://www.pizmonim.org/MP3/Huqat%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 39,
+      "parasha_name": "Huqat",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2881",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2881",
+      "mp3_url": "https://www.pizmonim.org/MP3/Huqat%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 39,
+      "parasha_name": "Huqat",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2882",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2882",
+      "mp3_url": "https://www.pizmonim.org/MP3/Huqat%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 39,
+      "parasha_name": "Huqat",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2883",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2883",
+      "mp3_url": "https://www.pizmonim.org/MP3/Huqat%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 39,
+      "parasha_name": "Huqat",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2884",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2884",
+      "mp3_url": "https://www.pizmonim.org/MP3/Huqat%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 39,
+      "parasha_name": "Huqat",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2885",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2885",
+      "mp3_url": "https://www.pizmonim.org/MP3/Huqat%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 40,
+      "parasha_name": "Balaq",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2890",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2890",
+      "mp3_url": "https://www.pizmonim.org/MP3/Balaq%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 40,
+      "parasha_name": "Balaq",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2891",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2891",
+      "mp3_url": "https://www.pizmonim.org/MP3/Balaq%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 40,
+      "parasha_name": "Balaq",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2892",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2892",
+      "mp3_url": "https://www.pizmonim.org/MP3/Balaq%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 40,
+      "parasha_name": "Balaq",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2893",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2893",
+      "mp3_url": "https://www.pizmonim.org/MP3/Balaq%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 40,
+      "parasha_name": "Balaq",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2894",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2894",
+      "mp3_url": "https://www.pizmonim.org/MP3/Balaq%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 40,
+      "parasha_name": "Balaq",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2895",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2895",
+      "mp3_url": "https://www.pizmonim.org/MP3/Balaq%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 40,
+      "parasha_name": "Balaq",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2896",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2896",
+      "mp3_url": "https://www.pizmonim.org/MP3/Balaq%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 41,
+      "parasha_name": "Pinehas",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2901",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2901",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pinehas%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 41,
+      "parasha_name": "Pinehas",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2902",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2902",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pinehas%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 41,
+      "parasha_name": "Pinehas",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2903",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2903",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pinehas%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 41,
+      "parasha_name": "Pinehas",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2904",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2904",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pinehas%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 41,
+      "parasha_name": "Pinehas",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2905",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2905",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pinehas%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 41,
+      "parasha_name": "Pinehas",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2906",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2906",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pinehas%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 41,
+      "parasha_name": "Pinehas",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2907",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2907",
+      "mp3_url": "https://www.pizmonim.org/MP3/Pinehas%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 42,
+      "parasha_name": "Matot",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2912",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2912",
+      "mp3_url": "https://www.pizmonim.org/MP3/Matot%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 42,
+      "parasha_name": "Matot",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2913",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2913",
+      "mp3_url": "https://www.pizmonim.org/MP3/Matot%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 42,
+      "parasha_name": "Matot",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2914",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2914",
+      "mp3_url": "https://www.pizmonim.org/MP3/Matot%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 42,
+      "parasha_name": "Matot",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2915",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2915",
+      "mp3_url": "https://www.pizmonim.org/MP3/Matot%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 42,
+      "parasha_name": "Matot",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2916",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2916",
+      "mp3_url": "https://www.pizmonim.org/MP3/Matot%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 42,
+      "parasha_name": "Matot",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2917",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2917",
+      "mp3_url": "https://www.pizmonim.org/MP3/Matot%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 42,
+      "parasha_name": "Matot",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2918",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2918",
+      "mp3_url": "https://www.pizmonim.org/MP3/Matot%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 43,
+      "parasha_name": "Masei",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2923",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2923",
+      "mp3_url": "https://www.pizmonim.org/MP3/Masei%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 43,
+      "parasha_name": "Masei",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2924",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2924",
+      "mp3_url": "https://www.pizmonim.org/MP3/Masei%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 43,
+      "parasha_name": "Masei",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2925",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2925",
+      "mp3_url": "https://www.pizmonim.org/MP3/Masei%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 43,
+      "parasha_name": "Masei",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2926",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2926",
+      "mp3_url": "https://www.pizmonim.org/MP3/Masei%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 43,
+      "parasha_name": "Masei",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2927",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2927",
+      "mp3_url": "https://www.pizmonim.org/MP3/Masei%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 43,
+      "parasha_name": "Masei",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2928",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2928",
+      "mp3_url": "https://www.pizmonim.org/MP3/Masei%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 43,
+      "parasha_name": "Masei",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2929",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2929",
+      "mp3_url": "https://www.pizmonim.org/MP3/Masei%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 44,
+      "parasha_name": "Debarim",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2934",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2934",
+      "mp3_url": "https://www.pizmonim.org/MP3/Debarim%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 44,
+      "parasha_name": "Debarim",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2935",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2935",
+      "mp3_url": "https://www.pizmonim.org/MP3/Debarim%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 44,
+      "parasha_name": "Debarim",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2936",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2936",
+      "mp3_url": "https://www.pizmonim.org/MP3/Debarim%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 44,
+      "parasha_name": "Debarim",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2937",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2937",
+      "mp3_url": "https://www.pizmonim.org/MP3/Debarim%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 44,
+      "parasha_name": "Debarim",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2938",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2938",
+      "mp3_url": "https://www.pizmonim.org/MP3/Debarim%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 44,
+      "parasha_name": "Debarim",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2939",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2939",
+      "mp3_url": "https://www.pizmonim.org/MP3/Debarim%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 44,
+      "parasha_name": "Debarim",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2940",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2940",
+      "mp3_url": "https://www.pizmonim.org/MP3/Debarim%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 45,
+      "parasha_name": "Vaethanan",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2945",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2945",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaethanan%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 45,
+      "parasha_name": "Vaethanan",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2946",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2946",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaethanan%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 45,
+      "parasha_name": "Vaethanan",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2947",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2947",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaethanan%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 45,
+      "parasha_name": "Vaethanan",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2948",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2948",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaethanan%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 45,
+      "parasha_name": "Vaethanan",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2949",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2949",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaethanan%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 45,
+      "parasha_name": "Vaethanan",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2950",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2950",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaethanan%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 45,
+      "parasha_name": "Vaethanan",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2951",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2951",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vaethanan%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 46,
+      "parasha_name": "Eqeb",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2956",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2956",
+      "mp3_url": "https://www.pizmonim.org/MP3/Eqeb%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 46,
+      "parasha_name": "Eqeb",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2957",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2957",
+      "mp3_url": "https://www.pizmonim.org/MP3/Eqeb%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 46,
+      "parasha_name": "Eqeb",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2958",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2958",
+      "mp3_url": "https://www.pizmonim.org/MP3/Eqeb%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 46,
+      "parasha_name": "Eqeb",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2959",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2959",
+      "mp3_url": "https://www.pizmonim.org/MP3/Eqeb%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 46,
+      "parasha_name": "Eqeb",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2960",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2960",
+      "mp3_url": "https://www.pizmonim.org/MP3/Eqeb%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 46,
+      "parasha_name": "Eqeb",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2961",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2961",
+      "mp3_url": "https://www.pizmonim.org/MP3/Eqeb%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 46,
+      "parasha_name": "Eqeb",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2962",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2962",
+      "mp3_url": "https://www.pizmonim.org/MP3/Eqeb%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 47,
+      "parasha_name": "Reeh",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2967",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2967",
+      "mp3_url": "https://www.pizmonim.org/MP3/Reeh%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 47,
+      "parasha_name": "Reeh",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2968",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2968",
+      "mp3_url": "https://www.pizmonim.org/MP3/Reeh%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 47,
+      "parasha_name": "Reeh",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2969",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2969",
+      "mp3_url": "https://www.pizmonim.org/MP3/Reeh%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 47,
+      "parasha_name": "Reeh",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2970",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2970",
+      "mp3_url": "https://www.pizmonim.org/MP3/Reeh%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 47,
+      "parasha_name": "Reeh",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2971",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2971",
+      "mp3_url": "https://www.pizmonim.org/MP3/Reeh%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 47,
+      "parasha_name": "Reeh",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2972",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2972",
+      "mp3_url": "https://www.pizmonim.org/MP3/Reeh%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 47,
+      "parasha_name": "Reeh",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2973",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2973",
+      "mp3_url": "https://www.pizmonim.org/MP3/Reeh%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 48,
+      "parasha_name": "Shofetim",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2978",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2978",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shofetim%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 48,
+      "parasha_name": "Shofetim",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2979",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2979",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shofetim%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 48,
+      "parasha_name": "Shofetim",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2980",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2980",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shofetim%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 48,
+      "parasha_name": "Shofetim",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2981",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2981",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shofetim%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 48,
+      "parasha_name": "Shofetim",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2982",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2982",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shofetim%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 48,
+      "parasha_name": "Shofetim",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2983",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2983",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shofetim%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 48,
+      "parasha_name": "Shofetim",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2984",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2984",
+      "mp3_url": "https://www.pizmonim.org/MP3/Shofetim%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 49,
+      "parasha_name": "Ki Tesse",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "2989",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2989",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tesse%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 49,
+      "parasha_name": "Ki Tesse",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "2990",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2990",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tesse%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 49,
+      "parasha_name": "Ki Tesse",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "2991",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2991",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tesse%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 49,
+      "parasha_name": "Ki Tesse",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "2992",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2992",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tesse%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 49,
+      "parasha_name": "Ki Tesse",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "2993",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2993",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tesse%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 49,
+      "parasha_name": "Ki Tesse",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "2994",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2994",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tesse%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 49,
+      "parasha_name": "Ki Tesse",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "2995",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=2995",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tesse%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 50,
+      "parasha_name": "Ki Tabo",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3000",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3000",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tabo%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 50,
+      "parasha_name": "Ki Tabo",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3001",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3001",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tabo%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 50,
+      "parasha_name": "Ki Tabo",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3002",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3002",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tabo%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 50,
+      "parasha_name": "Ki Tabo",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3003",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3003",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tabo%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 50,
+      "parasha_name": "Ki Tabo",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3004",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3004",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tabo%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 50,
+      "parasha_name": "Ki Tabo",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3005",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3005",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tabo%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 50,
+      "parasha_name": "Ki Tabo",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3006",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3006",
+      "mp3_url": "https://www.pizmonim.org/MP3/Ki%20Tabo%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 51,
+      "parasha_name": "Nissabim",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3011",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3011",
+      "mp3_url": "https://www.pizmonim.org/MP3/Nissabim%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 51,
+      "parasha_name": "Nissabim",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3012",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3012",
+      "mp3_url": "https://www.pizmonim.org/MP3/Nissabim%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 51,
+      "parasha_name": "Nissabim",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3013",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3013",
+      "mp3_url": "https://www.pizmonim.org/MP3/Nissabim%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 51,
+      "parasha_name": "Nissabim",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3014",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3014",
+      "mp3_url": "https://www.pizmonim.org/MP3/Nissabim%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 51,
+      "parasha_name": "Nissabim",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3015",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3015",
+      "mp3_url": "https://www.pizmonim.org/MP3/Nissabim%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 51,
+      "parasha_name": "Nissabim",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3016",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3016",
+      "mp3_url": "https://www.pizmonim.org/MP3/Nissabim%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 51,
+      "parasha_name": "Nissabim",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3017",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3017",
+      "mp3_url": "https://www.pizmonim.org/MP3/Nissabim%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 52,
+      "parasha_name": "Vayelekh",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3022",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3022",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayelekh%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 52,
+      "parasha_name": "Vayelekh",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3023",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3023",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayelekh%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 52,
+      "parasha_name": "Vayelekh",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3024",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3024",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayelekh%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 52,
+      "parasha_name": "Vayelekh",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3025",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3025",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayelekh%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 52,
+      "parasha_name": "Vayelekh",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3026",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3026",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayelekh%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 52,
+      "parasha_name": "Vayelekh",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3027",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3027",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayelekh%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 52,
+      "parasha_name": "Vayelekh",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3028",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3028",
+      "mp3_url": "https://www.pizmonim.org/MP3/Vayelekh%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 53,
+      "parasha_name": "Haazinu",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3033",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3033",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haazinu%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 53,
+      "parasha_name": "Haazinu",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3034",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3034",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haazinu%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 53,
+      "parasha_name": "Haazinu",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3035",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3035",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haazinu%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 53,
+      "parasha_name": "Haazinu",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3036",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3036",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haazinu%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 53,
+      "parasha_name": "Haazinu",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3037",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3037",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haazinu%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 53,
+      "parasha_name": "Haazinu",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3038",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3038",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haazinu%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 53,
+      "parasha_name": "Haazinu",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3039",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3039",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haazinu%20Shebii.mp3"
+    },
+    {
+      "parasha_number": 54,
+      "parasha_name": "VeZot HaBerakha",
+      "track_number": 1,
+      "aliya": "Rishon",
+      "recording_id": "3044",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3044",
+      "mp3_url": "https://www.pizmonim.org/MP3/VeZot%20Rishon.mp3"
+    },
+    {
+      "parasha_number": 54,
+      "parasha_name": "VeZot HaBerakha",
+      "track_number": 2,
+      "aliya": "Sheni",
+      "recording_id": "3045",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3045",
+      "mp3_url": "https://www.pizmonim.org/MP3/VeZot%20Sheni.mp3"
+    },
+    {
+      "parasha_number": 54,
+      "parasha_name": "VeZot HaBerakha",
+      "track_number": 3,
+      "aliya": "Shelishi",
+      "recording_id": "3046",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3046",
+      "mp3_url": "https://www.pizmonim.org/MP3/VeZot%20Shelishi.mp3"
+    },
+    {
+      "parasha_number": 54,
+      "parasha_name": "VeZot HaBerakha",
+      "track_number": 4,
+      "aliya": "Rebii",
+      "recording_id": "3047",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3047",
+      "mp3_url": "https://www.pizmonim.org/MP3/VeZot%20Rebii.mp3"
+    },
+    {
+      "parasha_number": 54,
+      "parasha_name": "VeZot HaBerakha",
+      "track_number": 5,
+      "aliya": "Hamishi",
+      "recording_id": "3048",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3048",
+      "mp3_url": "https://www.pizmonim.org/MP3/VeZot%20Hamishi.mp3"
+    },
+    {
+      "parasha_number": 54,
+      "parasha_name": "VeZot HaBerakha",
+      "track_number": 6,
+      "aliya": "Shishi",
+      "recording_id": "3049",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3049",
+      "mp3_url": "https://www.pizmonim.org/MP3/VeZot%20Shishi.mp3"
+    },
+    {
+      "parasha_number": 54,
+      "parasha_name": "VeZot HaBerakha",
+      "track_number": 7,
+      "aliya": "Shebii",
+      "recording_id": "3050",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3050",
+      "mp3_url": "https://www.pizmonim.org/MP3/VeZot%20Shebii.mp3"
+    }
+  ],
+  "haftarot": {
+    "1": {
+      "recording_id": "3351",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3351",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Bereshit.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "2": {
+      "recording_id": "3352",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3352",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Noah.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "3": {
+      "recording_id": "3353",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3353",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Lekh%20Lekha.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "4": {
+      "recording_id": "3354",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3354",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Vayera.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "5": {
+      "recording_id": "3355",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3355",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Haye%20Sarah.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "6": {
+      "recording_id": "3356",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3356",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Toledot.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "7": {
+      "recording_id": "3357",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3357",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Vayesse.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "8": {
+      "recording_id": "3358",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3358",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Vayishlah.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "9": {
+      "recording_id": "3359",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3359",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Vayesheb.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "10": {
+      "recording_id": "3360",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3360",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Miqes.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "11": {
+      "recording_id": "3361",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3361",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Vayigash.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "12": {
+      "recording_id": "3362",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3362",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Vayehi.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "13": {
+      "recording_id": "3363",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3363",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Shemot.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "14": {
+      "recording_id": "3364",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3364",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Vaera.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "15": {
+      "recording_id": "3365",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3365",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Bo.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "16": {
+      "recording_id": "3366",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3366",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Beshalah.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "17": {
+      "recording_id": "3367",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3367",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Yitro.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "18": {
+      "recording_id": "3368",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3368",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Mishpatim.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "19": {
+      "recording_id": "3369",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3369",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Terumah.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "20": {
+      "recording_id": "3370",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3370",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Tessave.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "21": {
+      "recording_id": "3371",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3371",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Ki%20Tisa.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "22": {
+      "recording_id": "3372",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3372",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Vayaqhel.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "23": {
+      "recording_id": "3373",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3373",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Pequdei.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "24": {
+      "recording_id": "3374",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3374",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Vayiqra.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "25": {
+      "recording_id": "3375",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3375",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Sav.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "26": {
+      "recording_id": "3376",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3376",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Shemini.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "27": {
+      "recording_id": "3377",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3377",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Tazria.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "28": {
+      "recording_id": "3378",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3378",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Messora.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "29": {
+      "recording_id": "3379",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3379",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Ahare.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "30": {
+      "recording_id": "3380",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3380",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Qedoshim.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "31": {
+      "recording_id": "3381",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3381",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Emor.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "32": {
+      "recording_id": "3382",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3382",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Behar.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "33": {
+      "recording_id": "3383",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3383",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Behuqotai.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "34": {
+      "recording_id": "3384",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3384",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Bemidbar.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "35": {
+      "recording_id": "3385",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3385",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Naso.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "36": {
+      "recording_id": "3386",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3386",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Behalotekha.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "37": {
+      "recording_id": "3387",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3387",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Shelah.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "38": {
+      "recording_id": "3388",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3388",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Qorah.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "39": {
+      "recording_id": "3389",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3389",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Huqat.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "40": {
+      "recording_id": "3390",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3390",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Balaq.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "41": {
+      "recording_id": "3391",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3391",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Pinehas.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "42": {
+      "recording_id": "3392",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3392",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Matot.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "43": {
+      "recording_id": "3393",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3393",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Masei.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "44": {
+      "recording_id": "3394",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3394",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Debarim.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "45": {
+      "recording_id": "3395",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3395",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Vaethanan.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "46": {
+      "recording_id": "3396",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3396",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Eqeb.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "47": {
+      "recording_id": "3397",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3397",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Reeh.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "48": {
+      "recording_id": "3398",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3398",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Shofetim.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "49": {
+      "recording_id": "3399",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3399",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Ki%20Tesse.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "50": {
+      "recording_id": "3400",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3400",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Ki%20Tabo.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "51": {
+      "recording_id": "3401",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3401",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Nissabim.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "52": {
+      "recording_id": "3402",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3402",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Vayelekh.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "53": {
+      "recording_id": "3403",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=3403",
+      "mp3_url": "https://www.pizmonim.org/MP3/Haftarat%20Haazinu.mp3",
+      "hazzan": "Hazzan Meyer Mickey Kairey",
+      "hazzan_short": "M. Kairey"
+    },
+    "54": {
+      "recording_id": "1243",
+      "recording_url": "https://www.pizmonim.org/book.php?recording=1243",
+      "mp3_url": "https://www.pizmonim.org/MP3/3002%20Cabasso.mp3",
+      "hazzan": "Hazzan Isaac Cabasso",
+      "hazzan_short": "I. Cabasso"
+    }
+  }
+}
